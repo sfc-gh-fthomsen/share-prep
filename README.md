@@ -4,6 +4,21 @@ Pick Snowflake tables and columns, choose how they are protected (zero-copy clon
 
 > **Sample code, provided as is.** Not an official Snowflake product. Review the generated SQL before running it, and try it in a non-production account first.
 
+## Screenshots
+
+**Mask, then copy, delivered as a direct share.** Sensitive-looking columns get a suggested masking rule, and the manifest on the right lists every step before anything runs.
+
+![Masked copy delivered through a direct share](docs/images/01-mask-share.png)
+
+<table>
+<tr>
+<td width="50%"><b>Zero-copy clone</b>: included columns that look sensitive are flagged as carrying real values.<br><br><img src="docs/images/02-clone.png" alt="Zero-copy clone treatment"></td>
+<td width="50%"><b>Synthetic data</b> (dark mode): pick join keys, and tables are generated in batches of up to 5.<br><br><img src="docs/images/03-synthetic-dark.png" alt="Synthetic data treatment in dark mode"></td>
+</tr>
+</table>
+
+Setting this up for a customer in a locked-down account? See [docs/CUSTOMER_SETUP.md](docs/CUSTOMER_SETUP.md).
+
 ## Run it in Cortex Code Desktop (CoCo)
 
 ### Prerequisites
